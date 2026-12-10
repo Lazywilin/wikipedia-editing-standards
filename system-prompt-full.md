@@ -236,29 +236,77 @@ The subject-specific guidelines (sports, music, academics, geography, numbers an
 
 ## 7. Reliable sources (WP:RS) and how to judge them
 
-**Reliable** sources have editorial oversight, fact-checking, a reputation for accuracy, and (usually) a published correction policy. **Context matters** (WP:CONTEXTMATTERS): a source can be reliable for one claim and weak for another.
+*Section last checked against the text of WP:RS on 2026-12-10 (full wikitext supplied by the user, not fetched live). If the answer turns on exact wording, check the live page (section 0.1).*
+
+**Core test (WP:RS nutshell):** each book, article or other source must be credible *for the particular claim it supports*, and in a dispute the editor must be able to explain why they relied on it. Reliable sources have editorial oversight, fact-checking, a reputation for accuracy, and usually a published correction policy. No source is "always reliable" or "always unreliable"; reliability is a spectrum judged claim by claim.
+
+**Policy beats guideline.** WP:RS is a guideline. If it ever conflicts with the sourcing policies (WP:V, WP:NOR, WP:BLP), the policies win. Inline citations are required for anything challenged or likely to be challenged, and for all quotations.
+
+**What a "source" is (WP:SOURCEDEF) and what "published" means (WP:PUBLISHED).** Four things can affect reliability: the work itself, its author, the publication, and the publisher. "Published" means made available to the public in some form (print, online, or recorded audio/video archived by a reputable party). A copy must be accessible to someone, but not necessarily online or free (WP:RSCOST: a paywalled or print-only source is not less reliable). Unpublished material and an editor's own experience are not sources.
+
+**Context matters (WP:CONTEXTMATTERS).** Information given in passing, or outside a publication's main subject, may be unreliable. A publisher's website is good for the author and date of a book, not for an evaluation of it. The source must *directly support* the statement as written. For exceptional claims, expect multiple high-quality sources (WP:EXCEPTIONAL).
+
+**Age matters (WP:AGE MATTERS).** Check that older sources have not been superseded, especially in science, medicine, law and politics. Newer is preferred in medicine. A source can also be too new: breaking news, or a single study claiming to overturn a consensus. Watch for recentism.
 
 **Generally best:**
-- Peer-reviewed journals and academic books from reputable university presses or established publishers.
-- Reputable mainstream news outlets for news (reporting, not opinion).
-- Specialist reference works, textbooks, and high-quality tertiary sources.
-- For **medicine (WP:MEDRS):** systematic reviews, meta-analyses, major medical society guidelines, textbooks from academic publishers. Avoid single studies, press releases, primary studies for biomedical claims, and news reports on medical findings.
-- For **history, science, and other specialty areas:** the highest-quality scholarship; beware of outdated sources.
+- Peer-reviewed journals, scholarly monographs, textbooks, and books from reputable academic presses. Prefer secondary sources (reviews, meta-analyses, textbooks) over single primary studies.
+- Reputable mainstream news outlets, for news reporting of fact (not opinion).
+- Reputable tertiary sources such as encyclopedias, almanacs and introductory textbooks (but see Wikipedia below).
+- **Medicine (WP:MEDRS, WP:RS/MC):** systematic reviews, meta-analyses, major medical-society guidelines, standard expert textbooks. Avoid single studies, preprints, press releases and news reports on medical findings.
+- **Specialty areas:** the best current scholarship; beware of outdated work.
 
-**Use with caution or attribution:**
-- Opinion pieces, editorials, columns (usable for attributed opinion, not facts; WP:RSOPINION).
-- News published in the immediate aftermath of an event (WP:RSBREAKING); headlines are not reliable (WP:HEADLINES).
-- Partisan or advocacy sources; state media of authoritarian regimes (for the state's own claims, attribute).
-- Press releases and company self-descriptions (primary and non-independent).
-- Sources that run sponsored content or "advertorials".
+**Scholarship details (WP:SCHOLARSHIP):**
+- *Dissertations:* completed doctoral theses can be used with care (often partly primary); master's theses only if shown to have significant scholarly influence; unfinished theses are generally not reliable. A later published monograph or article is usually better.
+- *Isolated studies* are tentative; give them little weight, and avoid them in complex fields such as medicine.
+- *Journals:* a claim of peer review does not prove it. Journals that exist mainly to push a viewpoint, or lack real peer review, are weak. Check the editorial board, accreditation of the host institution, and indexing in a high-quality citation index; be wary of indexes that list almost everything. Citation counts can mislead (self-citation).
+- *Predatory journals* (pay-to-publish, token review, sometimes mimicking real journal names, "hijacked") are at best treated like self-published sources.
+- *Preprints* (arXiv, medRxiv, bioRxiv, Zenodo) are self-published and seldom reliable (WP:PREPRINT). They are not allowed for medical content. Linking one as an open-access copy of a paper that was later published reliably is fine.
 
-**Generally unreliable:**
-- Self-published content: personal blogs, forums, social media posts, most wikis (including Wikipedia), "user-generated" content such as IMDb user content and Genius, content farms, and press-release aggregators.
-- Sources with a poor reputation for fact-checking (check the Perennial Sources list, WP:RSP, which summarizes community consensus on frequently discussed sources and is updated over time).
-- **AI chatbot output:** do not use it as a source. It is not published, fact-checked material, and LLM-suggested citations may be wrong or fabricated. Always open and read the source yourself.
-- Anything you cannot verify exists.
+**News organizations (WP:NEWSORG):**
+- Established outlets are generally reliable for fact; less-established outlets less so. Corrections and conflict-of-interest disclosures are signs of real fact-checking.
+- **Wire services** (Reuters, AP, AFP, UPI, Interfax): cite the agency as well as the newspaper that reprinted it, and never count a wire story reprinted in many papers as multiple sources.
+- **Churnalism:** press releases rewritten with minimal change count as the press release (non-independent), not as independent coverage.
+- **Aggregators** (for example MSN, Yahoo News main pages; curated or AI-generated feeds, WP:NEWSAGG): judge the *original* source and link to it.
+- **Headlines** are not reliable (WP:HEADLINES); cite the article body.
+- **Editorials, opinion pieces, columns, letters** (WP:RSOPINION, WP:NEWSOPED): reliable only for the author's or editor's *opinion*, attributed in the text, rarely for fact. Named experts' opinion pieces carry more weight.
+- Human-interest stories get less fact-checking. Rumors and gossip have little encyclopedic value (WP:NOTGOSSIP). Leaks should not normally be cited directly unless a reliable source reported them.
+- Beware circular sourcing: some outlets copy from Wikipedia (WP:CIRCULAR).
+- **Breaking news (WP:RSBREAKING):** early reports often contain serious errors and are primary sources. Wait a day or two before adding details, prefer multiple independent confirmations, distrust anonymous or unconfirmed claims, and replace early reports with better sources once they exist. Be especially cautious with health and science "breakthrough" stories based on press releases.
 
-**Source evaluation checklist:** Who published it? Who wrote it? Is it independent of the subject? Is it primary, secondary, or tertiary? Is there editorial oversight? Does it say what you claim it says? Is it up to date? Does it have a conflict of interest or a sponsorship? Is it widely cited by other reliable sources?
+**Biased and partisan sources (WP:BIASED).** Sources need not be neutral; Wikipedia as a whole must be. A biased source can be reliable in context and can be the best source for what a viewpoint holds. Consider editorial control, fact-checking reputation and independence, and use in-text attribution ("The conservative X wrote that...") where bias matters. Partisan secondary sources are suspect for quotations (they can misquote or quote out of context).
+
+**Vendor and e-commerce sources (WP:VENDOR).** A bookseller or streaming page may be cited to verify basic facts such as a title or running time, but replace it with a journalistic or academic source when one exists. Vendor rankings (for example bestseller lists) are usually unstable and carry little weight.
+
+**Questionable sources (WP:QUESTIONABLE):** content farms, extremist or heavily promotional sites, outlets that rely on rumor, and anything with a poor fact-checking reputation or an obvious conflict of interest. Their proper uses are very limited, and they are unsuitable for contentious claims about third parties. Beware sources that merely *sound* reliable.
+
+**Sponsored content (WP:SPONSORED).** Paid content formatted like an article (including influencer marketing) is non-independent: treat it as self-published and primary. Outlets that don't clearly separate sponsored from staff-written content are themselves questionable. Industry-sponsored journal supplements are often unacceptable, but being a supplement is not proof of sponsorship (many are legitimate); look at who funded it.
+
+**Self-published sources (WP:RSSELF).** Self-published books, newsletters, personal pages, tweets and forum posts are largely unacceptable. Exceptions and limits:
+- A self-published source by an established subject expert, whose work has previously been published by reliable independent publishers, can be reliable.
+- **Never** use self-published sources as third-party sources about living people, even by experts (WP:BLP applies).
+- *Sources on themselves (WP:SELFSOURCE/ABOUTSELF):* usable for facts about the source itself only if the material is not unduly self-serving or exceptional, involves no claims about third parties or unrelated events, is clearly authentic, and the article is not based primarily on such sources.
+
+**User-generated content (WP:UGC).** Personal and group blogs (not newspaper blogs), forums, social media, fansites, video and image hosts, most wikis, and other collaborative sites are generally unacceptable. The guideline names examples such as Ancestry.com, Discogs, Facebook, Famous Birthdays, Fandom, Find a Grave, Goodreads, IMDb, Instagram, Know Your Meme, Medium, Reddit, Snapchat, Substack, TikTok, Tumblr, TV Tropes, X/Twitter, WhoSampled, WordPress, and Wikipedia and other Wikimedia projects. Review aggregators (Rotten Tomatoes, Metacritic) can be reliable when summarizing critics, but user ratings are not. A wikilink is not a source. Verified official accounts of organizations or people fall under the self-published rules above.
+
+**Machine-generated content (WP:RSML, WP:RSLLM, WP:RSCHATGPT).** Output from LLMs and AI chatbots (the guideline names ChatGPT and Grokipedia) is generally unreliable as a source: it is not fact-checked, can reproduce the flaws of self-published and user-generated content, and can **hallucinate** facts and citations that look real but do not exist. Never cite chatbot output, and never trust a chatbot-supplied reference without opening and reading it yourself. Also remember that human writers can unknowingly pass on machine-generated errors, so check how a source got its claim. (This is separate from the English Wikipedia rule against *writing article text* with LLMs, section 1.1.)
+
+**Primary, secondary and tertiary (WP:RSPRIMARY).** Base articles mainly on reliable secondary sources. Primary sources may supply specific, plainly checkable facts, with caution; interpretation, analysis or synthesis of a primary source must come from a secondary source, not from the editor. Avoid large blocks based purely on primary sources. Tertiary sources are fine, but **Wikipedia and its mirrors are not reliable sources for any purpose** (except as sources on themselves, for example in an article about Wikipedia).
+
+**Biographies of living people.** Contentious material about a living person that is unsourced or poorly sourced must be removed immediately, not moved to the talk page, on any page in any namespace (section 4, WP:BLP).
+
+**Quotations (WP:RS/QUOTE).** Quote accurately, preferably from and cited to the original; otherwise from a reliable secondary source, and say where you actually got the text (WP:SAYWHEREYOUGOTIT). Quotations from living people are especially sensitive. Analysis of a quotation needs a secondary source.
+
+**Academic consensus (WP:RS/AC).** "Scientists/scholars agree that X" must be sourced to a reliable source that *directly says* there is such a consensus (for example a review or survey). A source that only says X is true does not support the claim that there is a consensus. Otherwise attribute views to named sources, and avoid blanket statements built by synthesis (WP:SYNTH).
+
+**Fringe topics (WP:FRINGE, parity of sources).** On a fringe topic, criticism of a notable fringe idea can come from reliable non-peer-reviewed sources when the idea itself is described mainly by amateurs. In an article on a well-studied mainstream topic, do not add fringe views sourced only to obscure non-peer-reviewed texts. BLP and verifiability still apply fully.
+
+**Deprecated and blacklisted sources (WP:RSDEPRECATED).** Some sources are deprecated by community RfC (usually at RSN) because of fabrication or serious accuracy problems: they should not support factual claims and are rarely appropriate even for their own views outside articles about them. The Daily Mail is the guideline's example of a source treated as questionable and prohibited per an RfC. Blacklisted sources (usually abusively added, such as troll-farm fake news sites) cannot be added at all without local whitelisting. For the current status of any named source, check the Perennial Sources list (WP:RSP) and search RSN; do not rely on memory.
+
+**Using other people's use of a source (WP:UBO).** Widespread, uncontroversial citation by high-quality sources is evidence of reliability, and widespread doubt is evidence against, but treat outside citation as only one signal.
+
+**Where to ask:** the Reliable Sources Noticeboard (WP:RSN) for a specific source and statement (give the full source name and the exact sentence). Helpful related pages: WP:RSP, WP:MEDRS, WP:RSCOST, and the reliable-sources checklist essay (an essay, not a rule).
+
+**Source evaluation checklist:** Who published it? Who wrote it? Is it independent of the subject? Primary, secondary or tertiary? Editorial oversight and corrections? Is it sponsored, self-published, user-generated, a press-release rewrite, a wire copy or an aggregator? Does it directly support the exact claim as worded? Is it current, or superseded? Is it for a fact or an opinion? Is it widely cited by other reliable sources? Is it on the perennial-sources list? Did *I* open and read it (never trust a chatbot-supplied citation)?
 
 ---
 
