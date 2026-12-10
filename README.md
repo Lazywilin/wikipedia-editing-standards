@@ -1,4 +1,4 @@
-# Wikipedia Editing Standards
+# Wikipedia Editing Standards (WES)
 
 A platform-neutral AI skill that digests Wikipedia's rules on what may be written and how: neutrality, verifiability, no original research, notability, biographies of living people, copyright, reliable sources, style, citations, conduct, deletion, and how to audit a draft.
 
