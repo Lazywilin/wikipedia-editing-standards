@@ -1,20 +1,10 @@
 {
- "generated": "2026-12-07T17:03:56.414833+00:00",
+ "generated": "2026-12-14T22:44:04.534135+00:00",
  "pages": {
-  "Help:Extended image syntax": {
-   "requested": "Wikipedia:Extended image syntax",
-   "revid": 1381746450,
-   "timestamp": "2026-10-24T14:46:18Z"
-  },
   "Help:Infobox": {
    "requested": "WP:INFOBOX",
    "revid": 1347186199,
    "timestamp": "2026-04-05T05:34:26Z"
-  },
-  "Template:Update after": {
-   "requested": "Wikipedia:Updating information",
-   "revid": 1373363398,
-   "timestamp": "2026-09-05T16:02:25Z"
   },
   "Wikipedia:Accuracy dispute": {
    "requested": "Wikipedia:Accuracy dispute",
@@ -28,8 +18,8 @@
   },
   "Wikipedia:Administrators": {
    "requested": "Wikipedia:Administrators",
-   "revid": 1389365141,
-   "timestamp": "2026-12-03T07:38:33Z"
+   "revid": 1391061158,
+   "timestamp": "2026-12-12T03:25:01Z"
   },
   "Wikipedia:Appealing a block": {
    "requested": "Wikipedia:Appealing a block",
@@ -53,8 +43,8 @@
   },
   "Wikipedia:Article size": {
    "requested": "Wikipedia:Article size",
-   "revid": 1389998050,
-   "timestamp": "2026-12-06T23:28:30Z"
+   "revid": 1391400956,
+   "timestamp": "2026-12-14T02:38:21Z"
   },
   "Wikipedia:Article titles": {
    "requested": "Wikipedia:Article titles",
@@ -68,18 +58,18 @@
   },
   "Wikipedia:Articles for deletion": {
    "requested": "WP:BEFORE",
-   "revid": 1389639956,
-   "timestamp": "2026-12-04T21:45:19Z"
+   "revid": 1391118419,
+   "timestamp": "2026-12-12T13:07:09Z"
   },
   "Wikipedia:Artificial intelligence": {
    "requested": "Wikipedia:Artificial intelligence",
-   "revid": 1389906693,
-   "timestamp": "2026-12-06T10:45:42Z"
+   "revid": 1390618332,
+   "timestamp": "2026-12-10T05:55:19Z"
   },
   "Wikipedia:Artificial intelligence resources": {
    "requested": "Wikipedia:Artificial intelligence resources",
-   "revid": 1389782830,
-   "timestamp": "2026-12-05T17:34:29Z"
+   "revid": 1391264333,
+   "timestamp": "2026-12-13T08:24:42Z"
   },
   "Wikipedia:As of": {
    "requested": "Wikipedia:As of",
@@ -88,8 +78,8 @@
   },
   "Wikipedia:Assume good faith": {
    "requested": "Wikipedia:Assume good faith",
-   "revid": 1388387142,
-   "timestamp": "2026-11-27T23:58:50Z"
+   "revid": 1390960734,
+   "timestamp": "2026-12-11T17:40:30Z"
   },
   "Wikipedia:Attack page": {
    "requested": "Wikipedia:Attack page",
@@ -108,8 +98,8 @@
   },
   "Wikipedia:Be bold": {
    "requested": "Wikipedia:Be bold",
-   "revid": 1390039136,
-   "timestamp": "2026-12-07T04:42:31Z"
+   "revid": 1391491547,
+   "timestamp": "2026-12-14T16:37:30Z"
   },
   "Wikipedia:Biographies of living persons": {
    "requested": "Wikipedia:Biographies of living persons",
@@ -118,8 +108,8 @@
   },
   "Wikipedia:Blocking policy": {
    "requested": "Wikipedia:Blocking policy",
-   "revid": 1389771794,
-   "timestamp": "2026-12-05T15:54:58Z"
+   "revid": 1390143391,
+   "timestamp": "2026-12-07T19:40:39Z"
   },
   "Wikipedia:Bot policy": {
    "requested": "Wikipedia:Bot policy",
@@ -198,23 +188,23 @@
   },
   "Wikipedia:Conflict of interest": {
    "requested": "Wikipedia:Conflict of interest",
-   "revid": 1389549795,
-   "timestamp": "2026-12-04T10:06:32Z"
+   "revid": 1391484444,
+   "timestamp": "2026-12-14T15:34:48Z"
   },
   "Wikipedia:Consensus": {
    "requested": "Wikipedia:Consensus",
-   "revid": 1386337087,
-   "timestamp": "2026-11-18T00:40:07Z"
+   "revid": 1390989314,
+   "timestamp": "2026-12-11T20:30:50Z"
   },
   "Wikipedia:Content assessment": {
    "requested": "Wikipedia:Content assessment",
-   "revid": 1389228731,
-   "timestamp": "2026-12-02T14:02:44Z"
+   "revid": 1390314519,
+   "timestamp": "2026-12-08T19:37:08Z"
   },
   "Wikipedia:Content forks": {
    "requested": "Wikipedia:Content forks",
-   "revid": 1389374669,
-   "timestamp": "2026-12-03T09:00:53Z"
+   "revid": 1390947065,
+   "timestamp": "2026-12-11T16:11:41Z"
   },
   "Wikipedia:Contentious topics": {
    "requested": "Wikipedia:Arbitration Committee/Discretionary sanctions",
@@ -368,13 +358,13 @@
   },
   "Wikipedia:Deletion policy": {
    "requested": "Wikipedia:Deletion policy",
-   "revid": 1383675664,
-   "timestamp": "2026-11-04T02:50:36Z"
+   "revid": 1391537887,
+   "timestamp": "2026-12-14T22:03:35Z"
   },
   "Wikipedia:Deletion process": {
    "requested": "Wikipedia:Deletion process",
-   "revid": 1389738008,
-   "timestamp": "2026-12-05T09:58:37Z"
+   "revid": 1391296477,
+   "timestamp": "2026-12-13T13:02:08Z"
   },
   "Wikipedia:Department directory": {
    "requested": "Wikipedia:Department directory",
@@ -387,9 +377,9 @@
    "timestamp": "2026-03-27T06:32:33Z"
   },
   "Wikipedia:Disambiguation": {
-   "requested": "Wikipedia:Disambiguation/PrimaryTopicDefinition",
-   "revid": 1384699055,
-   "timestamp": "2026-11-09T17:34:32Z"
+   "requested": "Wikipedia:Disambiguation",
+   "revid": 1391130648,
+   "timestamp": "2026-12-12T15:16:35Z"
   },
   "Wikipedia:Discord": {
    "requested": "Wikipedia:Discord",
@@ -403,8 +393,8 @@
   },
   "Wikipedia:Disruptive editing": {
    "requested": "Wikipedia:Disruptive editing",
-   "revid": 1370062911,
-   "timestamp": "2026-08-18T22:47:18Z"
+   "revid": 1391287733,
+   "timestamp": "2026-12-13T11:38:49Z"
   },
   "Wikipedia:Do not create hoaxes": {
    "requested": "Wikipedia:Do not create hoaxes",
@@ -423,8 +413,8 @@
   },
   "Wikipedia:Drafts": {
    "requested": "WP:DRAFTIFY",
-   "revid": 1389665241,
-   "timestamp": "2026-12-05T00:27:58Z"
+   "revid": 1391537388,
+   "timestamp": "2026-12-14T21:59:25Z"
   },
   "Wikipedia:Edit filter": {
    "requested": "Wikipedia:Edit filter",
@@ -443,13 +433,13 @@
   },
   "Wikipedia:Editing policy": {
    "requested": "Wikipedia:Editing policy",
-   "revid": 1387034796,
-   "timestamp": "2026-11-22T02:52:36Z"
+   "revid": 1391177734,
+   "timestamp": "2026-12-12T20:54:02Z"
   },
   "Wikipedia:Editor's index to Wikipedia": {
    "requested": "Wikipedia:Editor's index to Wikipedia",
-   "revid": 1380639425,
-   "timestamp": "2026-10-17T00:29:44Z"
+   "revid": 1391339724,
+   "timestamp": "2026-12-13T19:15:01Z"
   },
   "Wikipedia:Eight simple rules for editing our encyclopedia": {
    "requested": "Wikipedia:8 simple rules for editing our encyclopedia",
@@ -473,13 +463,13 @@
   },
   "Wikipedia:FAQ": {
    "requested": "Wikipedia:FAQ",
-   "revid": 1345572950,
-   "timestamp": "2026-03-26T21:06:56Z"
+   "revid": 1390689050,
+   "timestamp": "2026-12-10T13:56:54Z"
   },
   "Wikipedia:Featured articles": {
    "requested": "Wikipedia:Featured articles",
-   "revid": 1390006062,
-   "timestamp": "2026-12-07T00:35:20Z"
+   "revid": 1391468322,
+   "timestamp": "2026-12-14T12:42:59Z"
   },
   "Wikipedia:Featured content": {
    "requested": "Wikipedia:Featured content",
@@ -488,18 +478,18 @@
   },
   "Wikipedia:Featured lists": {
    "requested": "Wikipedia:Featured lists",
-   "revid": 1390099628,
-   "timestamp": "2026-12-07T13:50:15Z"
+   "revid": 1391474710,
+   "timestamp": "2026-12-14T14:00:13Z"
   },
   "Wikipedia:Featured pictures": {
    "requested": "Wikipedia:Featured pictures",
-   "revid": 1390120101,
-   "timestamp": "2026-12-07T17:00:25Z"
+   "revid": 1391395039,
+   "timestamp": "2026-12-14T01:51:02Z"
   },
   "Wikipedia:Featured topics": {
    "requested": "Wikipedia:Featured topics",
-   "revid": 1389478629,
-   "timestamp": "2026-12-03T23:13:17Z"
+   "revid": 1391541995,
+   "timestamp": "2026-12-14T22:35:10Z"
   },
   "Wikipedia:File names": {
    "requested": "Wikipedia:File names",
@@ -518,23 +508,23 @@
   },
   "Wikipedia:Gaming the system": {
    "requested": "Wikipedia:Gaming the system",
-   "revid": 1388928150,
-   "timestamp": "2026-11-30T23:27:49Z"
+   "revid": 1391265094,
+   "timestamp": "2026-12-13T08:29:39Z"
   },
   "Wikipedia:Global rights policy": {
    "requested": "Wikipedia:Global rights policy",
-   "revid": 1380749727,
-   "timestamp": "2026-10-17T16:52:06Z"
+   "revid": 1391110426,
+   "timestamp": "2026-12-12T11:14:33Z"
   },
   "Wikipedia:Glossary": {
    "requested": "Wikipedia:Glossary",
-   "revid": 1390099948,
-   "timestamp": "2026-12-07T13:54:01Z"
+   "revid": 1390324504,
+   "timestamp": "2026-12-08T20:51:09Z"
   },
   "Wikipedia:Good articles": {
    "requested": "Wikipedia:Good articles",
-   "revid": 1363740713,
-   "timestamp": "2026-07-12T03:15:37Z"
+   "revid": 1391542819,
+   "timestamp": "2026-12-14T22:42:28Z"
   },
   "Wikipedia:Good topics": {
    "requested": "Wikipedia:Good topics",
@@ -548,8 +538,8 @@
   },
   "Wikipedia:Hatnote": {
    "requested": "Wikipedia:Hatnote",
-   "revid": 1375516852,
-   "timestamp": "2026-09-18T07:27:22Z"
+   "revid": 1391426539,
+   "timestamp": "2026-12-14T05:46:52Z"
   },
   "Wikipedia:Here to build an encyclopedia": {
    "requested": "WP:NOTHERE",
@@ -593,13 +583,13 @@
   },
   "Wikipedia:Indic transliteration": {
    "requested": "Wikipedia:Indic transliteration",
-   "revid": 1367166411,
-   "timestamp": "2026-08-01T12:07:56Z"
+   "revid": 1391499189,
+   "timestamp": "2026-12-14T17:33:33Z"
   },
   "Wikipedia:LLM": {
    "requested": "WP:LLM",
-   "revid": 1390081519,
-   "timestamp": "2026-12-07T10:39:16Z"
+   "revid": 1390331495,
+   "timestamp": "2026-12-08T21:54:29Z"
   },
   "Wikipedia:LLM-assisted translation": {
    "requested": "Wikipedia:LLM-assisted translation",
@@ -613,8 +603,8 @@
   },
   "Wikipedia:Link rot": {
    "requested": "WP:LINKROT",
-   "revid": 1388968624,
-   "timestamp": "2026-12-01T03:58:01Z"
+   "revid": 1390431760,
+   "timestamp": "2026-12-09T08:52:12Z"
   },
   "Wikipedia:Linking to external harassment": {
    "requested": "Wikipedia:Linking to external harassment",
@@ -633,8 +623,8 @@
   },
   "Wikipedia:List of policies and guidelines": {
    "requested": "Wikipedia:POLICYLIST",
-   "revid": 1387653344,
-   "timestamp": "2026-11-25T00:22:05Z"
+   "revid": 1391500457,
+   "timestamp": "2026-12-14T17:43:34Z"
   },
   "Wikipedia:Logos": {
    "requested": "Wikipedia:Logos",
@@ -643,8 +633,8 @@
   },
   "Wikipedia:Maintenance": {
    "requested": "Wikipedia:Maintenance",
-   "revid": 1389758753,
-   "timestamp": "2026-12-05T13:50:05Z"
+   "revid": 1391122430,
+   "timestamp": "2026-12-12T13:50:38Z"
   },
   "Wikipedia:Make technical articles understandable": {
    "requested": "Wikipedia:Make technical articles understandable",
@@ -653,8 +643,8 @@
   },
   "Wikipedia:Manual of Style": {
    "requested": "Wikipedia:Manual of Style",
-   "revid": 1389562562,
-   "timestamp": "2026-12-04T12:40:44Z"
+   "revid": 1390631242,
+   "timestamp": "2026-12-10T07:44:57Z"
   },
   "Wikipedia:Manual of Style/Abbreviations": {
    "requested": "Wikipedia:Manual of Style/Abbreviations",
@@ -663,8 +653,8 @@
   },
   "Wikipedia:Manual of Style/Accessibility": {
    "requested": "Wikipedia:Manual of Style/Accessibility",
-   "revid": 1388623580,
-   "timestamp": "2026-11-29T02:28:28Z"
+   "revid": 1391317891,
+   "timestamp": "2026-12-13T16:13:20Z"
   },
   "Wikipedia:Manual of Style/Anime and manga": {
    "requested": "Wikipedia:Manual of Style/Anime and manga",
@@ -728,13 +718,13 @@
   },
   "Wikipedia:Manual of Style/Dates and numbers": {
    "requested": "Wikipedia:Manual of Style/Dates and numbers",
-   "revid": 1389712215,
-   "timestamp": "2026-12-05T06:13:25Z"
+   "revid": 1391298984,
+   "timestamp": "2026-12-13T13:25:05Z"
   },
   "Wikipedia:Manual of Style/Disambiguation pages": {
    "requested": "Wikipedia:Manual of Style/Disambiguation pages",
-   "revid": 1389679743,
-   "timestamp": "2026-12-05T01:55:43Z"
+   "revid": 1390200894,
+   "timestamp": "2026-12-08T01:39:44Z"
   },
   "Wikipedia:Manual of Style/Film": {
    "requested": "Wikipedia:Manual of Style/Film",
@@ -783,8 +773,8 @@
   },
   "Wikipedia:Manual of Style/Japan-related articles": {
    "requested": "Wikipedia:Manual of Style/Japan-related articles",
-   "revid": 1385643343,
-   "timestamp": "2026-11-14T12:37:27Z"
+   "revid": 1390794645,
+   "timestamp": "2026-12-11T00:18:55Z"
   },
   "Wikipedia:Manual of Style/Korea-related articles": {
    "requested": "Wikipedia:Manual of Style/Korea-related articles",
@@ -803,8 +793,8 @@
   },
   "Wikipedia:Manual of Style/Lead section": {
    "requested": "Wikipedia:Manual of Style/Lead section",
-   "revid": 1389177639,
-   "timestamp": "2026-12-02T05:40:04Z"
+   "revid": 1391009752,
+   "timestamp": "2026-12-11T22:26:58Z"
   },
   "Wikipedia:Manual of Style/Legal": {
    "requested": "Wikipedia:Manual of Style/Legal",
@@ -828,8 +818,8 @@
   },
   "Wikipedia:Manual of Style/Mathematics": {
    "requested": "Wikipedia:Manual of Style/Mathematics",
-   "revid": 1389731705,
-   "timestamp": "2026-12-05T08:51:14Z"
+   "revid": 1391390298,
+   "timestamp": "2026-12-14T01:18:48Z"
   },
   "Wikipedia:Manual of Style/Medicine-related articles": {
    "requested": "Wikipedia:Manual of Style/Medicine-related articles",
@@ -881,15 +871,10 @@
    "revid": 1332239136,
    "timestamp": "2026-01-10T18:47:44Z"
   },
-  "Wikipedia:Manual of Style/Romanization of Armenian": {
-   "requested": "Wikipedia:Naming conventions (Armenian)",
-   "revid": 1379726903,
-   "timestamp": "2026-10-11T16:10:33Z"
-  },
   "Wikipedia:Manual of Style/Self-references to avoid": {
    "requested": "Wikipedia:Manual of Style/Self-references to avoid",
-   "revid": 1386609675,
-   "timestamp": "2026-11-19T13:07:52Z"
+   "revid": 1391448934,
+   "timestamp": "2026-12-14T08:59:48Z"
   },
   "Wikipedia:Manual of Style/Singapore-related articles": {
    "requested": "Wikipedia:Manual of Style/Singapore-related articles",
@@ -923,8 +908,8 @@
   },
   "Wikipedia:Manual of Style/Text formatting": {
    "requested": "Wikipedia:Manual of Style/Text formatting",
-   "revid": 1370115039,
-   "timestamp": "2026-08-19T05:32:11Z"
+   "revid": 1390209751,
+   "timestamp": "2026-12-08T02:22:30Z"
   },
   "Wikipedia:Manual of Style/Titles of works": {
    "requested": "Wikipedia:Manual of Style/Titles of works",
@@ -938,8 +923,8 @@
   },
   "Wikipedia:Manual of Style/Trivia sections": {
    "requested": "Wikipedia:Manual of Style/Trivia sections",
-   "revid": 1363947015,
-   "timestamp": "2026-07-13T13:50:32Z"
+   "revid": 1390982941,
+   "timestamp": "2026-12-11T19:48:09Z"
   },
   "Wikipedia:Manual of Style/Video games": {
    "requested": "Wikipedia:Manual of Style/Video games",
@@ -973,18 +958,13 @@
   },
   "Wikipedia:Merging": {
    "requested": "WP:MERGE",
-   "revid": 1389427958,
-   "timestamp": "2026-12-03T17:21:43Z"
+   "revid": 1391096820,
+   "timestamp": "2026-12-12T09:32:26Z"
   },
   "Wikipedia:Naming conventions (Australian roads)": {
    "requested": "Wikipedia:Naming conventions (Australian roads)",
    "revid": 1306706948,
    "timestamp": "2025-08-19T07:12:37Z"
-  },
-  "Wikipedia:Naming conventions (Brussels)": {
-   "requested": "Wikipedia:WikiProject Belgium/Brussels naming conventions",
-   "revid": 1350672288,
-   "timestamp": "2026-04-23T08:02:49Z"
   },
   "Wikipedia:Naming conventions (Burmese)": {
    "requested": "Wikipedia:Naming conventions (Burmese)",
@@ -1028,8 +1008,8 @@
   },
   "Wikipedia:Naming conventions (Mongolian)": {
    "requested": "Wikipedia:Naming conventions (Mongolian)",
-   "revid": 1319098938,
-   "timestamp": "2025-10-27T20:11:41Z"
+   "revid": 1391197375,
+   "timestamp": "2026-12-12T23:27:08Z"
   },
   "Wikipedia:Naming conventions (New Zealand)": {
    "requested": "Wikipedia:Naming conventions (New Zealand)",
@@ -1055,11 +1035,6 @@
    "requested": "Wikipedia:Naming conventions (U.S. state and territory highways)",
    "revid": 1307620463,
    "timestamp": "2025-08-24T18:45:22Z"
-  },
-  "Wikipedia:Naming conventions (UK Parliament constituencies)": {
-   "requested": "Wikipedia:Naming conventions (UK Parliament constituencies)",
-   "revid": 1378449082,
-   "timestamp": "2026-10-04T15:20:27Z"
   },
   "Wikipedia:Naming conventions (UK stations)": {
    "requested": "Wikipedia:Naming conventions (UK stations)",
@@ -1148,8 +1123,8 @@
   },
   "Wikipedia:Naming conventions (fauna)": {
    "requested": "Wikipedia:Naming conventions (fauna)",
-   "revid": 1371952639,
-   "timestamp": "2026-08-29T15:19:27Z"
+   "revid": 1391519563,
+   "timestamp": "2026-12-14T19:59:39Z"
   },
   "Wikipedia:Naming conventions (films)": {
    "requested": "Wikipedia:Naming conventions (films)",
@@ -1175,11 +1150,6 @@
    "requested": "Wikipedia:Naming conventions (languages)",
    "revid": 1375190105,
    "timestamp": "2026-09-16T09:36:42Z"
-  },
-  "Wikipedia:Naming conventions (law enforcement agency categories)": {
-   "requested": "Wikipedia:Naming conventions (law enforcement agency categories)",
-   "revid": 1342207242,
-   "timestamp": "2026-03-07T17:58:14Z"
   },
   "Wikipedia:Naming conventions (lists)": {
    "requested": "Wikipedia:Naming conventions (lists)",
@@ -1213,8 +1183,8 @@
   },
   "Wikipedia:Naming conventions (political parties)": {
    "requested": "Wikipedia:Naming conventions (political parties)",
-   "revid": 1089557982,
-   "timestamp": "2022-05-24T13:47:38Z"
+   "revid": 1390346912,
+   "timestamp": "2026-12-09T00:01:21Z"
   },
   "Wikipedia:Naming conventions (royalty and nobility)": {
    "requested": "Wikipedia:Naming conventions (royalty and nobility)",
@@ -1227,7 +1197,7 @@
    "timestamp": "2026-11-02T22:15:54Z"
   },
   "Wikipedia:Naming conventions (sports)": {
-   "requested": "Wikipedia:Naming conventions (sportspeople)",
+   "requested": "Wikipedia:Naming conventions (sports)",
    "revid": 1383996487,
    "timestamp": "2026-11-06T01:47:48Z"
   },
@@ -1258,8 +1228,8 @@
   },
   "Wikipedia:Neutral point of view": {
    "requested": "Wikipedia:Neutral point of view",
-   "revid": 1389320200,
-   "timestamp": "2026-12-03T01:47:30Z"
+   "revid": 1391317380,
+   "timestamp": "2026-12-13T16:07:33Z"
   },
   "Wikipedia:No disclaimers": {
    "requested": "Wikipedia:No disclaimers",
@@ -1273,8 +1243,8 @@
   },
   "Wikipedia:No original research": {
    "requested": "Wikipedia:No original research",
-   "revid": 1387229518,
-   "timestamp": "2026-11-23T02:35:16Z"
+   "revid": 1391515261,
+   "timestamp": "2026-12-14T19:31:56Z"
   },
   "Wikipedia:No personal attacks": {
    "requested": "Wikipedia:No personal attacks",
@@ -1303,8 +1273,8 @@
   },
   "Wikipedia:Notability": {
    "requested": "Wikipedia:Notability",
-   "revid": 1388733211,
-   "timestamp": "2026-11-29T20:42:04Z"
+   "revid": 1390450825,
+   "timestamp": "2026-12-09T11:41:54Z"
   },
   "Wikipedia:Notability (academics)": {
    "requested": "Wikipedia:Notability (academics)",
@@ -1318,8 +1288,8 @@
   },
   "Wikipedia:Notability (books)": {
    "requested": "Wikipedia:Notability (books)",
-   "revid": 1373982524,
-   "timestamp": "2026-09-09T03:10:38Z"
+   "revid": 1391114666,
+   "timestamp": "2026-12-12T12:16:46Z"
   },
   "Wikipedia:Notability (events)": {
    "requested": "Wikipedia:Notability (events)",
@@ -1348,13 +1318,18 @@
   },
   "Wikipedia:Notability (organizations and companies)": {
    "requested": "Wikipedia:Notability (organizations and companies)",
-   "revid": 1388220241,
-   "timestamp": "2026-11-27T03:30:02Z"
+   "revid": 1391176243,
+   "timestamp": "2026-12-12T20:40:45Z"
   },
   "Wikipedia:Notability (people)": {
    "requested": "Wikipedia:Notability (people)",
    "revid": 1378471043,
    "timestamp": "2026-10-04T17:33:31Z"
+  },
+  "Wikipedia:Notability (species)": {
+   "requested": "Wikipedia:Notability (species)",
+   "revid": 1352704266,
+   "timestamp": "2026-05-05T19:48:42Z"
   },
   "Wikipedia:Notability (sports)": {
    "requested": "Wikipedia:Notability (sports)",
@@ -1368,8 +1343,8 @@
   },
   "Wikipedia:Noticeboards": {
    "requested": "Wikipedia:Noticeboards",
-   "revid": 1381685242,
-   "timestamp": "2026-10-24T03:31:38Z"
+   "revid": 1391333627,
+   "timestamp": "2026-12-13T18:26:34Z"
   },
   "Wikipedia:Offensive material": {
    "requested": "Wikipedia:Offensive material",
@@ -1398,8 +1373,8 @@
   },
   "Wikipedia:Ownership of content": {
    "requested": "Wikipedia:Ownership of content",
-   "revid": 1386489318,
-   "timestamp": "2026-11-18T21:05:40Z"
+   "revid": 1390943013,
+   "timestamp": "2026-12-11T15:44:58Z"
   },
   "Wikipedia:Page blanking": {
    "requested": "Wikipedia:Page blanking",
@@ -1413,8 +1388,8 @@
   },
   "Wikipedia:Paid-contribution disclosure": {
    "requested": "Wikipedia:Paid-contribution disclosure",
-   "revid": 1389035155,
-   "timestamp": "2026-12-01T12:13:03Z"
+   "revid": 1391484245,
+   "timestamp": "2026-12-14T15:33:05Z"
   },
   "Wikipedia:Patent nonsense": {
    "requested": "Wikipedia:Patent nonsense",
@@ -1433,18 +1408,13 @@
   },
   "Wikipedia:Please do not bite the newcomers": {
    "requested": "Wikipedia:Please do not bite the newcomers",
-   "revid": 1388574225,
-   "timestamp": "2026-11-28T21:43:50Z"
+   "revid": 1391223823,
+   "timestamp": "2026-12-13T03:12:16Z"
   },
   "Wikipedia:Policies and guidelines": {
    "requested": "Wikipedia:Policies and guidelines",
    "revid": 1386555012,
    "timestamp": "2026-11-19T03:58:17Z"
-  },
-  "Wikipedia:Preparing images for upload": {
-   "requested": "Wikipedia:Preparing images for upload",
-   "revid": 1318968417,
-   "timestamp": "2025-10-27T01:59:41Z"
   },
   "Wikipedia:Presumptive removal of AI-generated content": {
    "requested": "Wikipedia:Presumptive removal of AI-generated content",
@@ -1458,13 +1428,13 @@
   },
   "Wikipedia:Project namespace": {
    "requested": "Wikipedia:Project namespace",
-   "revid": 1382833203,
-   "timestamp": "2026-10-30T15:12:25Z"
+   "revid": 1391278569,
+   "timestamp": "2026-12-13T10:14:16Z"
   },
   "Wikipedia:Proposed deletion": {
    "requested": "Wikipedia:Proposed deletion",
-   "revid": 1363155541,
-   "timestamp": "2026-07-08T11:41:46Z"
+   "revid": 1391355887,
+   "timestamp": "2026-12-13T21:20:18Z"
   },
   "Wikipedia:Proposed deletion of biographies of living people": {
    "requested": "Wikipedia:Proposed deletion of biographies of living people",
@@ -1473,8 +1443,8 @@
   },
   "Wikipedia:Protection policy": {
    "requested": "Wikipedia:Protection policy",
-   "revid": 1386168683,
-   "timestamp": "2026-11-17T02:11:25Z"
+   "revid": 1391521516,
+   "timestamp": "2026-12-14T20:11:29Z"
   },
   "Wikipedia:Public domain": {
    "requested": "Wikipedia:Public domain",
@@ -1498,8 +1468,8 @@
   },
   "Wikipedia:Redirect": {
    "requested": "Wikipedia:Redirect",
-   "revid": 1389784502,
-   "timestamp": "2026-12-05T17:49:12Z"
+   "revid": 1390296869,
+   "timestamp": "2026-12-08T17:40:21Z"
   },
   "Wikipedia:Reference desk": {
    "requested": "Wikipedia:Reference desk",
@@ -1558,13 +1528,13 @@
   },
   "Wikipedia:Revision deletion": {
    "requested": "Wikipedia:Revision deletion",
-   "revid": 1380843639,
-   "timestamp": "2026-10-18T08:17:34Z"
+   "revid": 1391070346,
+   "timestamp": "2026-12-12T05:00:17Z"
   },
   "Wikipedia:Rollback": {
    "requested": "Wikipedia:Rollback",
-   "revid": 1381582176,
-   "timestamp": "2026-10-23T13:45:51Z"
+   "revid": 1391395148,
+   "timestamp": "2026-12-14T01:51:38Z"
   },
   "Wikipedia:Scientific citation guidelines": {
    "requested": "Wikipedia:Scientific citation guidelines",
@@ -1573,13 +1543,13 @@
   },
   "Wikipedia:Set index articles": {
    "requested": "Wikipedia:Set index articles",
-   "revid": 1371912146,
-   "timestamp": "2026-08-29T07:53:45Z"
+   "revid": 1390677785,
+   "timestamp": "2026-12-10T12:34:29Z"
   },
   "Wikipedia:Shortcut": {
    "requested": "Wikipedia:Shortcut",
-   "revid": 1380017079,
-   "timestamp": "2026-10-13T08:02:00Z"
+   "revid": 1390309640,
+   "timestamp": "2026-12-08T19:04:13Z"
   },
   "Wikipedia:Shortcut index": {
    "requested": "Wikipedia:Shortcut index",
@@ -1588,8 +1558,8 @@
   },
   "Wikipedia:Signatures": {
    "requested": "Wikipedia:Signatures",
-   "revid": 1383760220,
-   "timestamp": "2026-11-04T18:07:47Z"
+   "revid": 1391046046,
+   "timestamp": "2026-12-12T01:48:53Z"
   },
   "Wikipedia:Simplified ruleset": {
    "requested": "Wikipedia:Simplified ruleset",
@@ -1598,8 +1568,8 @@
   },
   "Wikipedia:Sockpuppetry": {
    "requested": "Wikipedia:Sockpuppetry",
-   "revid": 1387392416,
-   "timestamp": "2026-11-23T19:31:08Z"
+   "revid": 1391006327,
+   "timestamp": "2026-12-11T22:13:52Z"
   },
   "Wikipedia:Soft redirect": {
    "requested": "Wikipedia:Soft redirect",
@@ -1618,13 +1588,13 @@
   },
   "Wikipedia:Speedy deletion": {
    "requested": "Wikipedia:Speedy deletion",
-   "revid": 1389901027,
-   "timestamp": "2026-12-06T09:29:52Z"
+   "revid": 1390768321,
+   "timestamp": "2026-12-10T21:38:23Z"
   },
   "Wikipedia:Speedy keep": {
    "requested": "Wikipedia:Speedy keep",
-   "revid": 1386409057,
-   "timestamp": "2026-11-18T10:42:10Z"
+   "revid": 1391355639,
+   "timestamp": "2026-12-13T21:18:30Z"
   },
   "Wikipedia:Spellchecking": {
    "requested": "Wikipedia:Spellchecking",
@@ -1633,8 +1603,8 @@
   },
   "Wikipedia:Splitting": {
    "requested": "WP:SPLIT",
-   "revid": 1387651922,
-   "timestamp": "2026-11-25T00:16:08Z"
+   "revid": 1390150242,
+   "timestamp": "2026-12-07T20:30:24Z"
   },
   "Wikipedia:Spoiler": {
    "requested": "Wikipedia:Spoiler",
@@ -1643,8 +1613,8 @@
   },
   "Wikipedia:Spoken articles": {
    "requested": "Wikipedia:Spoken articles",
-   "revid": 1390028417,
-   "timestamp": "2026-12-07T03:06:28Z"
+   "revid": 1391493727,
+   "timestamp": "2026-12-14T16:52:48Z"
   },
   "Wikipedia:Stand-alone lists": {
    "requested": "Wikipedia:Stand-alone lists",
@@ -1673,8 +1643,8 @@
   },
   "Wikipedia:Summary style": {
    "requested": "Wikipedia:Summary style",
-   "revid": 1381579154,
-   "timestamp": "2026-10-23T13:15:33Z"
+   "revid": 1391113898,
+   "timestamp": "2026-12-12T12:05:42Z"
   },
   "Wikipedia:Talk page guidelines": {
    "requested": "Wikipedia:Talk page guidelines",
@@ -1718,8 +1688,8 @@
   },
   "Wikipedia:Third opinion": {
    "requested": "WP:3O",
-   "revid": 1389809555,
-   "timestamp": "2026-12-05T20:56:45Z"
+   "revid": 1391427448,
+   "timestamp": "2026-12-14T05:54:25Z"
   },
   "Wikipedia:Tips": {
    "requested": "Wikipedia:Tips",
@@ -1728,8 +1698,8 @@
   },
   "Wikipedia:Tools": {
    "requested": "Wikipedia:Tools",
-   "revid": 1383934109,
-   "timestamp": "2026-11-05T18:02:29Z"
+   "revid": 1391226319,
+   "timestamp": "2026-12-13T03:31:33Z"
   },
   "Wikipedia:Trifecta": {
    "requested": "Wikipedia:Trifecta",
@@ -1743,13 +1713,13 @@
   },
   "Wikipedia:User pages": {
    "requested": "Wikipedia:User pages",
-   "revid": 1386932536,
-   "timestamp": "2026-11-21T14:55:50Z"
+   "revid": 1391191938,
+   "timestamp": "2026-12-12T22:39:30Z"
   },
   "Wikipedia:Userboxes": {
    "requested": "Wikipedia:Userboxes",
-   "revid": 1386675383,
-   "timestamp": "2026-11-19T22:21:43Z"
+   "revid": 1391532600,
+   "timestamp": "2026-12-14T21:20:16Z"
   },
   "Wikipedia:Username policy": {
    "requested": "Wikipedia:Username policy",
@@ -1763,8 +1733,8 @@
   },
   "Wikipedia:Verifiability": {
    "requested": "Wikipedia:Verifiability",
-   "revid": 1390114658,
-   "timestamp": "2026-12-07T16:11:53Z"
+   "revid": 1390221039,
+   "timestamp": "2026-12-08T03:42:56Z"
   },
   "Wikipedia:Volunteer Response Team": {
    "requested": "Wikipedia:Volunteer Response Team",
@@ -1776,45 +1746,15 @@
    "revid": 1387147023,
    "timestamp": "2026-11-22T19:53:12Z"
   },
-  "Wikipedia:WikiProject Belgium/Alternate language names": {
-   "requested": "Wikipedia:WikiProject Belgium/Alternate language names",
-   "revid": 1318523842,
-   "timestamp": "2025-10-24T11:16:47Z"
-  },
-  "Wikipedia:WikiProject Belgium/Castle, country house, ch\u00e2teau and kasteel naming conventions": {
-   "requested": "Wikipedia:WikiProject Belgium/Castle, country house, ch\u00e2teau and kasteel naming conventions",
-   "revid": 1318523911,
-   "timestamp": "2025-10-24T11:17:25Z"
-  },
-  "Wikipedia:WikiProject College football/Naming conventions": {
-   "requested": "Wikipedia:WikiProject College football/Naming conventions",
-   "revid": 1318427466,
-   "timestamp": "2025-10-23T20:09:46Z"
-  },
   "Wikipedia:WikiProject Council/Directory": {
    "requested": "Wikipedia:WikiProject Council/Directory",
-   "revid": 1387028327,
-   "timestamp": "2026-11-22T02:03:19Z"
+   "revid": 1390141933,
+   "timestamp": "2026-12-07T19:31:16Z"
   },
   "Wikipedia:WikiProject Council/Guide": {
    "requested": "Wikipedia:WikiProject Council/Guide",
    "revid": 1389772992,
    "timestamp": "2026-12-05T16:07:09Z"
-  },
-  "Wikipedia:WikiProject Ireland/Ireland Category Norms": {
-   "requested": "Wikipedia:WikiProject Ireland/Ireland Category Norms",
-   "revid": 1334583397,
-   "timestamp": "2026-01-24T12:14:24Z"
-  },
-  "Wikipedia:WikiProject Mining/Style guide": {
-   "requested": "Wikipedia:WikiProject Mining/Style guide",
-   "revid": 1318427171,
-   "timestamp": "2025-10-23T20:08:07Z"
-  },
-  "Wikipedia:WikiProject Swiss municipalities/Article title conventions": {
-   "requested": "Wikipedia:WikiProject Swiss municipalities/Article title conventions",
-   "revid": 1378595062,
-   "timestamp": "2026-10-05T03:43:34Z"
   },
   "Wikipedia:Wikimedia policy": {
    "requested": "Wikipedia:Wikimedia policy",
@@ -1833,18 +1773,13 @@
   },
   "Wikipedia:Wikipedia is not a dictionary": {
    "requested": "Wikipedia:Wikipedia is not a dictionary",
-   "revid": 1385948672,
-   "timestamp": "2026-11-16T02:20:57Z"
-  },
-  "Wikipedia:Wikipedia is not for things made up one day": {
-   "requested": "Wikipedia:Wikipedia is not for things made up one day",
-   "revid": 1381674990,
-   "timestamp": "2026-10-24T01:58:53Z"
+   "revid": 1390945312,
+   "timestamp": "2026-12-11T16:00:14Z"
   },
   "Wikipedia:Writing articles with large language models": {
    "requested": "Wikipedia:Writing articles with large language models",
-   "revid": 1389979256,
-   "timestamp": "2026-12-06T21:09:38Z"
+   "revid": 1391484834,
+   "timestamp": "2026-12-14T15:38:16Z"
   }
  }
 }
